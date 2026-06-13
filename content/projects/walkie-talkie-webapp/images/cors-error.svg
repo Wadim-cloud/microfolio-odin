@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300">
+  <rect width="600" height="300" fill="#1a1a2e"/>
+  
+  <text x="300" y="40" text-anchor="middle" fill="#fff" font-family="monospace" font-size="16" font-weight="bold">Console Output - CORS Error</text>
+  
+  <!-- Terminal-like box -->
+  <rect x="30" y="60" width="540" height="200" rx="5" fill="#0d0d0d"/>
+  
+  <!-- Prompt -->
+  <text x="45" y="90" fill="#4ade80" font-family="monospace" font-size="12">❌ Socket.IO CONNECTION ERROR: No 'Access-Control-Allow-Origin'</text>
+  <text x="45" y="115" fill="#666" font-family="monospace" font-size="10">   Error type: RuntimeError</text>
+  <text x="45" y="135" fill="#666" font-family="monospace" font-size="10">   Description: CORS policy blocked request</text>
+  <text x="45" y="155" fill="#666" font-family="monospace" font-size="10">   Context: XMLHttpRequest response blocked</text>
+  
+  <line x1="45" y1="170" x2="510" y2="170" stroke="#333"/>
+  
+  <text x="45" y="195" fill="#f59e0b" font-family="monospace" font-size="11">🔧 SOLUTION:</text>
+  <text x="45" y="220" fill="#aaa" font-family="monospace" font-size="10">   app.use(cors({</text>
+  <text x="60" y="240" fill="#aaa" font-family="monospace" font-size="10">     origin: ['https://lazoooz.wadiem.cloudns.be'],</text>
+  <text x="60" y="260" fill="#aaa" font-family="monospace" font-size="10">     credentials: true</text>
+  <text x="45" y="280" fill="#aaa" font-family="monospace" font-size="10">   }));</text>
+</svg>

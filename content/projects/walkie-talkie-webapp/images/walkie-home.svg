@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#1a1a2e"/>
+  <text x="400" y="50" text-anchor="middle" fill="#0099ff" font-family="system-ui" font-size="28" font-weight="bold">LAZOOZ Walkie-Talkie</text>
+  
+  <!-- Status bar -->
+  <rect x="50" y="80" width="700" height="60" rx="8" fill="#111"/>
+  <text x="70" y="110" fill="#aaa" font-family="system-ui" font-size="14">Status</text>
+  <text x="200" y="110" fill="#4ade80" font-family="system-ui" font-size="14" font-weight="bold">Connected</text>
+  <text x="350" y="110" fill="#aaa" font-family="system-ui" font-size="14">Room:</text>
+  <text x="420" y="110" fill="#fff" font-family="system-ui" font-size="14">MISSION-CONTROL</text>
+  <text x="600" y="110" fill="#aaa" font-family="system-ui" font-size="14">Transport:</text>
+  <text x="720" y="110" fill="#3b82f6" font-family="system-ui" font-size="14">websocket</text>
+  
+  <!-- Floating radio tile -->
+  <rect x="550" y="150" width="180" height="180" rx="12" fill="#222" stroke="#333" stroke-width="2"/>
+  <circle cx="640" cy="240" r="60" fill="#000" stroke="#0099ff" stroke-width="3"/>
+  <text x="640" y="245" text-anchor="middle" fill="#0099ff" font-family="system-ui" font-size="14" font-weight="bold">PTT</text>
+  
+  <!-- Info card -->
+  <rect x="50" y="180" width="450" height="300" rx="12" fill="#111"/>
+  <text x="70" y="220" fill="#fff" font-family="system-ui" font-size="18" font-weight="bold">👥 Participants (3)</text>
+  <line x1="70" y1="240" x2="480" y2="240" stroke="#333" stroke-width="1"/>
+  
+  <!-- Participant list -->
+  <rect x="70" y="260" width="410" height="40" rx="6" fill="#222"/>
+  <text x="90" y="285" fill="#fff" font-family="system-ui" font-size="14">👤 user-abc123 (you)</text>
+  
+  <rect x="70" y="310" width="410" height="40" rx="6" fill="#222"/>
+  <text x="90" y="335" fill="#fff" font-family="system-ui" font-size="14">👥 user-xyz789</text>
+  
+  <rect x="70" y="360" width="410" height="40" rx="6" fill="#222"/>
+  <text x="90" y="385" fill="#fff" font-family="system-ui" font-size="14">👥 user-def456</text>
+  
+  <!-- Footer -->
+  <text x="400" y="520" text-anchor="middle" fill="#64748b" font-family="system-ui" font-size="14">Half-duplex push-to-talk • Single speaker at a time</text>
+</svg>

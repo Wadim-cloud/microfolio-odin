@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300">
+  <rect width="900" height="300" fill="#1a1a2e"/>
+  
+  <!-- State 1: Idle -->
+  <text x="150" y="30" text-anchor="middle" fill="#fff" font-family="system-ui" font-size="16" font-weight="bold">State 1: IDLE</text>
+  <circle cx="150" cy="100" r="60" fill="#000" stroke="#0099ff" stroke-width="3"/>
+  <text x="150" y="105" text-anchor="middle" fill="#0099ff" font-family="system-ui" font-size="14" font-weight="bold">PTT</text>
+  <text x="150" y="190" text-anchor="middle" fill="#94a3b8" font-family="system-ui" font-size="12">Ready to transmit</text>
+  <text x="150" y="210" text-anchor="middle" fill="#64748b" font-family="system-ui" font-size="10">Click or press SPACE</text>
+  
+  <!-- State 2: Transmitting -->
+  <text x="450" y="30" text-anchor="middle" fill="#fff" font-family="system-ui" font-size="16" font-weight="bold">State 2: TRANSMITTING</text>
+  <circle cx="450" cy="100" r="60" fill="#0099ff" stroke="#0ff" stroke-width="3">
+    <animate attributeName="opacity" values="1;0.6;1" dur="0.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="450" y="105" text-anchor="middle" fill="#000" font-family="system-ui" font-size="14" font-weight="bold">TX</text>
+  <text x="450" y="190" text-anchor="middle" fill="#4ade80" font-family="system-ui" font-size="12">📡 Broadcasting audio</text>
+  <text x="450" y="210" text-anchor="middle" fill="#64748b" font-family="system-ui" font-size="10">Release to stop</text>
+  
+  <!-- State 3: Waiting/Disabled -->
+  <text x="750" y="30" text-anchor="middle" fill="#fff" font-family="system-ui" font-size="16" font-weight="bold">State 3: WAITING</text>
+  <circle cx="750" cy="100" r="60" fill="#4b5563" stroke="#666" stroke-width="2" opacity="0.7"/>
+  <text x="750" y="105" text-anchor="middle" fill="#94a3b8" font-family="system-ui" font-size="12" font-weight="bold">WAIT</text>
+  <text x="750" y="190" text-anchor="middle" fill="#f87171" font-family="system-ui" font-size="12">Someone else speaking</text>
+  <text x="750" y="210" text-anchor="middle" fill="#64748b" font-family="system-ui" font-size="10">Wait for your turn</text>
+</svg>

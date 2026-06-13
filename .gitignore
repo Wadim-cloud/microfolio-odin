@@ -1,0 +1,14 @@
+# Build output
+dist/
+
+# Go build artifacts
+microfolio
+*.test
+*.out
+
+# Odin & Local artifacts
+microfolio_local
+microfolio_vps_bin
+microfolio-odin
+sync_state.json
+*.log
