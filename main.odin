@@ -846,7 +846,16 @@ copy_static_files :: proc(out_dir: string) {
 	defer os.walker_destroy(&w)
 	for info in os.walker_walk(&w) {
 		if info.type == .Directory { continue }
-		rel, _ := filepath.rel("static", info.fullpath, context.allocator)
+		rel: string
+		idx := strings.index(info.fullpath, "/static/")
+		if idx == -1 {
+			idx = strings.index(info.fullpath, "\\static\\")
+		}
+		if idx == -1 {
+			rel = filepath.base(info.fullpath)
+		} else {
+			rel = info.fullpath[idx + 8:]
+		}
 		out, _ := filepath.join({out_dir, rel}, context.allocator)
 		_ = os.make_directory_all(filepath.dir(out))
 		data, err := os.read_entire_file_from_path(info.fullpath, context.allocator)
